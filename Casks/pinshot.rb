@@ -1,6 +1,6 @@
 cask "pinshot" do
-  version "0.6.1"
-  sha256 "80cd6b7f106bd327b8f1dda6d7d81b9d9ff3169e0c323ac4e3d13a09ad594a70"
+  version "0.6.2"
+  sha256 "91c55cc05db8a6c4d68c8dbdcab1505255bd3c00d73abbb5a6f5a371a25785ad"
 
   url "https://github.com/DoChaoing/PinShot/releases/download/v#{version}/PinShot-#{version}-arm64.zip"
   name "PinShot"
